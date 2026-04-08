@@ -1,0 +1,8 @@
+#!/bin/bash
+
+for file in files/*; do
+    name=$(basename "$file")
+    first=${name:0:1}
+    first=$(echo "$first" | tr '[:upper:]' '[:lower:]')
+    mv "$file" "$first"/
+done
